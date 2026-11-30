@@ -1,0 +1,19 @@
+{
+"name": "WorkPay Pro - Calcolo Ore e Stipendio",
+"short_name": "WorkPay Pro",
+"description": "Calcolatore professionale di ore lavorate, straordinari, notturni, festivi, ferie e stipendio.",
+"start_url": "./index.html",
+"scope": "./",
+"display": "standalone",
+"orientation": "portrait-primary",
+"background_color": "#0f172a",
+"theme_color": "#1e293b",
+"icons": [
+{
+"src": "./icon-512.png",
+"sizes": "512x512",
+"type": "image/png",
+"purpose": "any"
+}
+]
+}
