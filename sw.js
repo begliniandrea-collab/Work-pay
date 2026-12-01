@@ -1,4 +1,4 @@
-```javascript
+
 const CACHE_NAME = 'workpay-pro-v2';
 const ASSETS = ['./', './index.html', './manifest.json'];
 
@@ -28,4 +28,3 @@ self.addEventListener('fetch', (event) => {
       .catch(() => caches.match(event.request))
   );
 });
-```
